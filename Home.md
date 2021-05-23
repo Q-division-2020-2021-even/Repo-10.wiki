@@ -1,0 +1,15 @@
+# Engineering Exploration
+## Course Project: Rope walking bot 
+### TEAM DETAILS:
+Team No:10
+|Roll No.|Student Name|
+|--------|------------|
+|1722|Sudeep|
+|1724|Jahnavi H|
+|1725|Vaishnavi P|
+|1737|Nikhil K|
+
+
+
+
+
