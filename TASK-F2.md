@@ -1,0 +1,3 @@
+# Design a system for a factory:
+
+## ## The rope walking bot should be lightweight and of low maintenance.It should be stable and should be able to withstand extreme conditions.It should be controlled by a remote and should have long lasting battery life.It should be able to carry load of around 500gms-1Kg.It should travel with an average speed of about 0.18 m/s in horizontal direction.It’s dimension should be 25*25*25 Cms.It should grip the rope firmly and carry the load to the destination .It should alert the user if overloaded and intimate once it reaches the destination.It should unload by itself.
