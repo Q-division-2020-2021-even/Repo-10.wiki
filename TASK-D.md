@@ -1,4 +1,5 @@
 |Sl.No|List all Constraints|User group|Write (Common, unique/ Contradictory*)|
+|-----|--------------------|----------|--------------------------------------|
 |1|It should carry around 500gm-1kgs|.user 2|common|
 |2|0-0.18 meters per second| user2|common|
 |3|Less than 5000rs|user 2|unique|
