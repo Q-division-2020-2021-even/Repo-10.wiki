@@ -23,6 +23,26 @@ Limb turns in reverse direction. light wave changes the direction of the limbs i
 |01|https://www.researchgate.net/publication/327287370_Design_and_Analysis_of_Spring-Based_Rope_Climbing_Robot_Proceedings_of_iNaCoMM_2017|The robots moving on a rope are an interesting domain with research potential and various applications. The rope climbing robot uses wheels powered by the DC motors for climbing the vertical rope. It can traverse horizontal ropes as well. The springs attached to the wheels are used for passive clinging of the robot to the rope. The stiffness of the spring was calculated on the basis of the payload and the motion capabilities of the robot. The proposed design gives two degrees-of-freedom (DOF) to the robot, i.e., translation and rotation about the rope. The power required for climbing at different inclinations is reported. The design proposed here is of low cost, easy to build, and control. USES: It can be useful for surveillance purposes, for delivering help in disaster situations, inspection of cable suspension bridges, power plant chimneys, and cooling towers.| WHEELS, SPRINGS &OTHER THINGS LIKE ALUMINIUM REQUIRED FOR BUILDING THE MODEL| 12V DC LITHIUM POLYMER RECHARGABLE BATTERY ,MICROCONTROLLER(ARDUINO UNO),DC MOTOR,PS3CONTROLLER,MOTOR DRIVE.|
 |02|http://www.mecs-press.org/ijisa/ijisa-v5-n9/IJISA-V5-N9-1.pdf|In this paper we have developed a robot capable of rope climbing in both horizontal and vertical direction. Furthermore, the robot has the ability to perform surveillance using a camera mounted on top of the robot. The quality of the transmitted video from the camera to the computer is clear and stable. Hence the developed robot is a good choice for surveillance purposes. In addition, it can be used to traverse floors of a building. It uses an IR sensor to sense strips attached at each floor. Once the strips are sensed, a dropping mechanism is activated in which a specific object is dropped to the targeted floor or location. The robot can work in automatic mode or manual through RF signals from an RF transmitter. Finally the robot is cost effective compared to many other developed robots for rope climbing.|Remote Control, Mechanical Charges, Battery, Camera, Miscellaneous.|Micro Controller, DC Motor dropping, DC Motor (Porsc), IR Sensors, RF Modules, Decoders, Relays.|
 
+|Roll No:1725|Name:Vaishnavi Patil|
+|------------|--------------|
+
+| Sl.No | Link Address | Product Features | Mechanical Components | Electrical Components |
+|-------|--------------|------------------|-----------------------|-----------------------|
+|01|http://www.nacomm03.ammindia.org/Articles/Rob009.pdf|ROBO-Sloth:It’s based on a four-bar mechanism: the backbone and the gripper.It consists of self locking linkages to prevent the robot from slipping down under its own weight. The control system is designed such that when the gripper and the backbone are operated in coordination it will simulate the climbing motion of  a sloth. The weight of this robot has been kept minimum to maximize the payload capacity .The speed of the operation has been kept intentionally low so that while in operation the ROBO-Sloth could be slow , silent and inconspicuous. The self locking nature makes it very reliable. It moves back and forth on a well defined path(rope/wire).|Aluminum sheets, Brass ,worm and worm wheel, Gear box, Pulleys ,Grippers, Shafts, Bushes|12V DC supply, Electronic circuit ,DC Motors|
+
+| Sl.No | Link Address | Product Features | Mechanical Components | Electrical Components |
+|-------|--------------|------------------|-----------------------|-----------------------|
+|02|https://core.ac.uk/download/pdf/21751843.pdf|The inchworm gait :It essentially works by alternating gripping between each connector and sliding the other end along the rope in the desired direction. Much of the attention in developing the rope climbing action was on getting the attachments to grip and release at the appropriate times and consistently.| Climbing Ascender , PVC Pipe | Modular self reconfigurable robots(Superbot) , DC Motor|
+
+
+
+
+
+
+
+
+
+
 
 
 
