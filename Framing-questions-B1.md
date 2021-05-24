@@ -17,6 +17,14 @@ O1.|It should bear the extreme conditions (External features of the bot)|  |
 O2.|Remote control (Controlling of the bot)|  |
 O3.|It should be lightweight ,easy to use with low maintenance cost.|  |
 
+|Number |Constraints(Pick answers marked with C)|Guide Review|
+|-------|---------------------------------------|------------|
+B1.|500-1500gms (Maximum weight to be carried by the bot)|  |  |  |
+B2.|0.2 meters per second (Speed of the bot)|  |  |  |
+B3.|25cms by 25cms by 25cms (Size of the bot)|  |  |  |
+B4.|Horizontal direction (Motion of the bot)|  |  |  |
+
+
 
 
 
