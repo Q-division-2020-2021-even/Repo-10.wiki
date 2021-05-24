@@ -11,5 +11,13 @@
 09.How should the robot be?|It should be stable and high performance.|O|
 10.What other functions do you desire in the robot?|It should be self-unloading and should alert us when it is overloaded.|F|
 
+|Number|Objectives (Pick answers marked with O)|Guide Review|
+|------|---------------------------------------|------------|
+O1.|It should be lightweight.|  |
+O2.|It should be remote controlled.|  |
+O3. |It should be stable and high performance.|  |
+O4. |It should have a long lasting battery life.|  |
+
+
 
 
