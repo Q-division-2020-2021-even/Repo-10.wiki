@@ -11,5 +11,12 @@
 9.What should be the size of machine??|25cms by 25cms by 25cms|C|
 10.Do u have anything to add to the rope walking bot??|It must give an alert message after reaching the destination.|F|
 
+|Number|Objectives (Pick answers marked with O)|Guide Review|
+|-----|---------------------------------------|------------|
+O1.|It should bear the extreme conditions (External features of the bot)|  |
+O2.|Remote control (Controlling of the bot)|  |
+O3.|It should be lightweight ,easy to use with low maintenance cost.|  |
+
+
 
 
