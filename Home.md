@@ -6,7 +6,7 @@ Team No:10
 |--------|------------|
 |1722|Sudeep|
 |1724|Jahnavi H|
-|1725|Vaishnavi P|
+|1725|Vaishnavi Patil|
 |1737|Nikhil Kulkarni|
 
 
