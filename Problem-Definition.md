@@ -14,60 +14,28 @@ Rope walking bot can be used to transport the supplies to a higher altitudes as 
 Rope walking robot can be used for carrying and unloading objects at places with unfavourable conditions for humans.
 
 # Task B
-|Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function?Write O/F/C|
+|Frame the question and ask your partner |Write Answer|Is the answer an objective, constraint of function?Write O/F/C|
 |---------------------------------------|------------|--------------------------------------------------------------|
-1.What amount of weight  rope walking bot should be able to carry?|400-500gms|C|
-2.How do you expect the robot to be?| It should be a stable robot which holds the rope firmly and  reach the destination without any glitch |O|
-3.What should be the speed of the rope walking bot?|0 - 0.2 m/s|C|
-4.How do you want to control the rope walking bot? | Using  a remote |O|
+1.What amount of load the rope walking bot should be able to carry?|400-500gms|C|
+2.How would you expect the robot to be?| It should be a lightweight and stable robot which would hold the rope firmly and  reach the destination without any glitch. It should be a low maintenance bot.  |O|
+3.At what speed would you want the robot to travel??|0 - 0.2 m/s|C|
+4.How would you like to control the bot? | Using  a remote |O|
 5.In which direction the robot has to move?|Horizontal direction|C|
-7.What are the other things you want in your robot?|It should intimate when overloaded.|F|
-8.How should be the rope walking bot? |It should be ,lightweight,easy to use with low maintenance cost.|O|
-9.What should be the size of machine??|25cms by 25cms by 25cms|C|
-10.Do u have anything to add to the rope walking bot??|It must give an alert message after reaching the destination.|F|
-11.For what purpose will you be using the rope walking bot?|In the factory to carry goods.|F|
-12.How much are you willing to pay for the robot?|Less than 5000rs|C|
-13.What other features do you desire in the robot?|It should have a long lasting battery life.|O|
-14.How should the robot be?|It should be stable and high performance.|O|
-15.What other functions do you desire in the robot?|It should be self-unloading and should alert us when it is overloaded.|F|
-
-
-
-|Number|Objectives (Pick answers marked with O)|Guide Review|
-|-----|---------------------------------------|------------|
-O1.|It should bear the extreme conditions (External features of the bot)|  |
-O2.|Remote control (Controlling of the bot)|  |
-O3.|It should be lightweight ,easy to use with low maintenance cost.|  |
-O4. |It should be stable and high performance.|  |
-O5. |It should have a long lasting battery life.|  |
-
-
-
-|Number |Constraints(Pick answers marked with C)|Guide Review|
-|-------|---------------------------------------|------------|
-B1.|500-1500gms (Maximum weight to be carried by the bot)|  |  |  |
-B2.|25cms by 25cms by 25cms (Size of the bot)|  |  |  |
-B3.|Horizontal direction (Motion of the bot)|  |  |  |
-B4.|0-0.18m/s|  |
-B5.|Less than 5000rs|  |
-
-|Number|List the functions (Pick answers marked with F)|Guide Review|
-|------|-----------------------------------------------|------------|
-F1.|It should hold the rope firmly and move to the destination without any glitch (Gripping of the bot)|  | 
-F2.|It must give an alert message after reaching the destination(Intimation weather the bot has reached the destination)|  |
-F3.|It should intimate when overloaded.|  |
-F4.|In the factory to carry goods.|  |
-F5.|It should be self-unloading and should alert us when it is overloaded.|  |
-
-
+6.What other features would you want in your robot?|It should alert the user when overloaded|F|
+7.What should the size of the bot be?|It's dimensions should be 25cms*25cms*25cms|C|
+8.For what purpose will you be using the rope walking bot?|In the factory to carry goods.|F|
+9.How much are you willing to pay for the robot?|Less than Rs 5000|C|
+10.On what should the bot be operated ?|It should be battery operated. |O|
+11.What other functions do you desire in the robot?|It should be self-unloading and should alert the user when it is overloaded.|F|
+12.Do u have anything else to add to the rope walking bot??|It should alert the user after reaching the destination. |F|
 # Task C,D,E,F : 
 |Sl.No| Objectives| User group |Write (Common, unique/ Contradictory*)|
 |-----|-----------|------------|--------------------------------------|
 |1|It should be lightweight |User 2|Common|
-|2|It should able to withstand extreme conditions |User 2|Unique|
-|3|It should be easy to use with low maintenance |User 2|Common|
-|4|It should be stable and with high performance |User 1|Common|
-|5|It should have long lasting battery life| User 1|Unique|
+|3|It should be user friendly. |User 2|Common|
+|3|It should be a low maintenance bot low maintenance |User 2|Common|
+|4|It should be stable |User 1|Common|
+|5|It should be battery operated| User 1|Unique|
 |6|It should move in horizontal direction.|user1|common|
 
 ### Problem definition 1.1:
@@ -75,7 +43,7 @@ F5.|It should be self-unloading and should alert us when it is overloaded.|  |
 
 |Sl.No| Constraints |User group |Write (Common, unique/ Contradictory*)|
 |-----|-------------|-----------|--------------------------------------|
-|1|It should carry around 500gm-1kg load |User 2|Common|
+|1|It should carry around 400-500gms load |User 2|Common|
 |2|It should cost less than 5000rs|User 2|Unique|
 |3|It should be of the dimensions : 25cms*25cms*25cms. |User 1|Common|
 |4|It should travel with a speed of about 0.2m/s.| User 1 | Common |
@@ -90,7 +58,8 @@ F5.|It should be self-unloading and should alert us when it is overloaded.|  |
 |-----|-----------|-----------|----------------------|
 |1|In the factory to carry goods. |User 2|Common|
 |2|It should hold the rope firmly and reach the destination without any glitch.| User 1|Unique|
-|3|It should be self-unloading and should alert us when it is overloaded .|User 2|Common|
+|3|It should be self-unloading | User 2| unique |
+|4|It should alert us when it is overloaded .|User 2|Common|
 |4|It must give an intimate the user once it reaches the destination. |User 1|Unique|
 
 
