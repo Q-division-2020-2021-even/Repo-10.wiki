@@ -68,6 +68,7 @@ F5.|It should be self-unloading and should alert us when it is overloaded.|  |
 |3|It should be easy to use with low maintenance |User 2|Common|
 |4|It should be stable and with high performance |User 1|Common|
 |5|It should have long lasting battery life| User 1|Unique|
+|6|It should move in horizontal direction.|user1|common|
 
 ### Problem definition 1.1:
 * The rope walking bot should be lightweight and of low maintenance .It should be stable and should be able to withstand extreme conditions. It should have long lasting battery life. and have high performance.
@@ -76,10 +77,10 @@ F5.|It should be self-unloading and should alert us when it is overloaded.|  |
 |-----|-------------|-----------|--------------------------------------|
 |1|It should carry around 500gm-1kg load |User 2|Common|
 |2|It should cost less than 5000rs|User 2|Unique|
-|3|It should move in Horizontal Direction .|User 2|Common|
-|4|It should be of the dimensions : 25cms*25cms*25cms. |User 1|Common|
-|5|It should travel with a speed of about 0.2m/s.| User 1 | Common |
-|6|It should be remote controlled. | User 1 | Common |
+|3|It should be of the dimensions : 25cms*25cms*25cms. |User 1|Common|
+|4|It should travel with a speed of about 0.2m/s.| User 1 | Common |
+|5|It should be remote controlled. | User 1 | Common |
+
 
 ### Problem Definition 1.2:
 * The rope walking bot should be lightweight and of low maintenance. It should be stable and should be able to withstand extreme conditions. It should be controlled by a remote and should have long lasting battery life. It should be able to carry load of around 500gms-1Kg.It should travel with an average speed of about 0.2 m/s in horizontal direction. It should be of the dimensions , 25*25*25 Cms.It should cost less that Rs 5000.
