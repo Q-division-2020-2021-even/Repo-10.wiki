@@ -17,7 +17,7 @@ Rope walking robot can be used for carrying and unloading objects at places with
 |Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function?Write O/F/C|
 |---------------------------------------|------------|--------------------------------------------------------------|
 1.What amount of weight  rope walking bot should be able to carry?|400-500gms|C|
-2.How do you expect the robot to be?| It should be a stable robot which would hold the rope firmly and  reach the destination without any glitch |O|
+2.How do you expect the robot to be?| It should be a stable robot which holds the rope firmly and  reach the destination without any glitch |O|
 3.What should be the speed of the rope walking bot?|0 - 0.2 m/s|C|
 4.How do you want to control the rope walking bot? | Using  a remote |O|
 5.In which direction the robot has to move?|Horizontal direction|C|
