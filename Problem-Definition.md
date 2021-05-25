@@ -1,4 +1,4 @@
-
+# Task B
 |Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function?Write O/F/C|
 |---------------------------------------|------------|--------------------------------------------------------------|
 1.What amount of weight  rope walking bot should be able to carry?|500-1500gms|C|
