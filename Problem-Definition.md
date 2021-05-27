@@ -66,7 +66,7 @@ Rope walking robot can be used for carrying and unloading objects at places with
 
 ## Design a system for a factory:
 ### Problem Definition 1.3:
-* The rope walking bot should be a lightweight ,user friendly , low maintenance and a stable bot that travels in horizontal direction . It must be  battery operated  and remote controlled. It should be able to carry load of around 500gms-1Kg and travel with an average speed of about 0.2 m/s. It's dimensions should be 25*25*25 Cm and must cost less that Rs 5000. The bot must have a firm grip on the rope and carry the load to its destination . It is supposed to alert the user if overloaded and once it reaches the destination, where it has to unload by itself.
+* The rope walking bot should be a lightweight ,user friendly , low maintenance and a stable bot that travels in horizontal direction . It must be  battery operated  and remote controlled. It should be able to carry load of around 500gms-1Kg and travel with an average speed of about 0.2 m/s. It's dimensions should be 25*25*25 Cm and must cost less that Rs 5000. The bot must have a firm grip on the rope and has carry the load to its destination . It is supposed to alert the user if overloaded and once it reaches the destination, where it has to unload by itself.
 
 
 
