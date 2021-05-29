@@ -25,7 +25,7 @@ Rope walking robot can be used for carrying and unloading objects at places with
 7.What are the other things you want in your robot?|It should intimate when overloaded.|F
 8.How should be the rope walking bot? |It should be lightweight,easy to use with low cost maintenance .|O
 9.What should be the size of machine??|Dimensions of the bot should be 25*25*25 cms.|C
-10.Do u have anything to add to the rope walking bot??|It must give an alert message after reaching the destination.|F
+10.Do u have anything to add to the rope walking bot??|It must give an alert message after reaching the destination , indicate the speed and detect the obstacles in its path|F
 
 |Number|Objectives (Pick answers marked with O)|Guide review|
 |------|---------------------------------------|------------|
@@ -47,6 +47,8 @@ B3. |Dimensions of the bot should be 25*25*25 cms.| |
 F1.|It should hold the rope firmly and move to the destination without any glitch (Gripping of the bot) |  |
 F2.|It must give an alert message after reaching the destination.(Alert weather the bot has reached the destination)|  |
 F3.|It should alert when overloaded.|  |
+F4.|It should indicate the speed at which it's  travelling.|  |
+F5.|It should detect the obstacles in its path.|  |
 
 # Task B2
 |Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function?Write O/F/C|
@@ -60,7 +62,7 @@ F3.|It should alert when overloaded.|  |
 07.What other features do you desire in the robot?|It should be battery operated.|O
 08.In which direction the robot has to move?|It should move in Horizontal direction.|O
 09.How do you expect the robot be?|It should be a stable robot which holds the rope firmly and reaches the destination without any glitch.|F
-10.What other functions do you desire in the robot?|It should unload automatically and should alert us when it is overloaded .|F
+10.What other functions do you desire in the robot?|It should unload automatically and should alert us when it is overloaded and calculate the distance that it has to cover.|F
 
 |Number|Objectives (Pick answers marked with O)|Guide review|
 |------|---------------------------------------|------------|
@@ -82,6 +84,7 @@ F2.|It should unload automatically and must alert us when it is overloaded.|  |
 F3.|It should hold the rope firmly.|  |
 F4.|It must reach the destination without any glitch.|  |
 F5.|It should be a stable robot.|  |
+F6.|It should calculate the distance it has to cover|  |
 
 
 
@@ -118,7 +121,10 @@ F5.|It should be a stable robot.|  |
 |2|It should hold the rope firmly and reach the destination without any glitch.| User 1|Unique|
 |3|It should be self-unloading | User 2| unique |
 |4|It should alert us when it is overloaded .|User 2|Common|
-|4|It should alert the user once it reaches the destination. |User 1|Unique|
+|5|It should alert the user once it reaches the destination. |User 1|Unique|
+|6|It should calculate the distance that it has to cover. | User 2 | Unique |
+|7|It should indicate the speed at which its travelling.| User 1 | Unique |
+|8|It should detect the obstacles in its path.| User 1 | Unique |
 
 
 ## Design a system for a factory:
