@@ -44,8 +44,8 @@ B3. |Dimensions of the bot should be 25*25*25 cms.| |
 
 |Number|List the functions (Pick answers marked with F)|Guide review|
 |------|-----------------------------------------------|------------|
-F1.|It should hold the rope firmly and move to the destination without any glitch (Gripping of the bot) |  |
-F2.|It must give an alert message after reaching the destination.(Alert weather the bot has reached the destination)|  |
+F1.|It should hold the rope firmly. |  |
+F2.|It should alert the user on reaching the destination|  |
 F3.|It should alert when overloaded.|  |
 F4.|It should indicate the speed at which it's  travelling.|  |
 F5.|It should detect the obstacles in its path.|  |
@@ -84,7 +84,7 @@ F2.|It should unload automatically and must alert us when it is overloaded.|  |
 F3.|It should hold the rope firmly.|  |
 F4.|It must reach the destination without any glitch.|  |
 F5.|It should be a stable robot.|  |
-F6.|It should calculate the distance it has to cover|  |
+
 
 
 
@@ -122,14 +122,13 @@ F6.|It should calculate the distance it has to cover|  |
 |3|It should be self-unloading | User 2| unique |
 |4|It should alert us when it is overloaded .|User 2|Common|
 |5|It should alert the user once it reaches the destination. |User 1|Unique|
-|6|It should calculate the distance that it has to cover. | User 2 | Unique |
-|7|It should indicate the speed at which its travelling.| User 1 | Unique |
-|8|It should detect the obstacles in its path.| User 1 | Unique |
+|6|It should indicate the speed at which its travelling.| User 1 | Unique |
+|7|It should detect the obstacles in its path.| User 1 | Unique |
 
 
 ## Design a system for a factory:
 ### Problem Definition 1.3:
-* The rope walking bot should be a lightweight ,user friendly , low maintenance and a stable bot that travels in horizontal direction . It must be  battery operated  and remote controlled. It should be able to carry load of around 400-500gms and travel with an average speed of about 0.2 m/s. It's dimensions should be 25*25*25 cm and must cost less that Rs 5000. The bot must have a firm grip on the rope and has to carry the load to its destination and it's also expected to calculate the distance by itself. It is supposed to alert the user when overloaded and once it reaches the destination, where it has to unload by itself. In addition to this , it has to also indicate the speed at which it's travelling and should detect the obstacles in its path.
+* The rope walking bot should be a lightweight ,user friendly , low maintenance and a stable bot that travels in horizontal direction . It must be  battery operated  and remote controlled. It should be able to carry load of around 400-500gms and travel with an average speed of about 0.2 m/s. It's dimensions should be 25*25*25 cm and must cost less that Rs 5000. The bot must have a firm grip on the rope and has to carry the load to its destination. It is supposed to alert the user when overloaded and once it reaches the destination, where it has to unload by itself. In addition to this , it has to also indicate the speed at which it's travelling and should detect the obstacles in its path.
 
 
 
