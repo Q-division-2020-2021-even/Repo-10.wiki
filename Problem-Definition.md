@@ -25,7 +25,7 @@ Rope walking robot can be used for carrying and unloading objects at places with
 7.What are the other things you want in your robot?|It should intimate when overloaded.|F
 8.How should be the rope walking bot? |It should be lightweight,easy to use with low cost maintenance .|O
 9.What should be the size of machine??|Dimensions of the bot should be 25*25*25 cms.|C
-10.Do u have anything to add to the rope walking bot??|It must give an alert message after reaching the destination , indicate the speed and detect the obstacles in its path|F
+10.Do u have anything to add to the rope walking bot??|It mus alert the user after on reaching the destination , indicate the speed and detect the obstacles in its path|F
 
 |Number|Objectives (Pick answers marked with O)|Guide review|
 |------|---------------------------------------|------------|
