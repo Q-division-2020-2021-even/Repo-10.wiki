@@ -8,6 +8,15 @@
 |Use of standard parts|8|
 |Cost|5|
 
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%202.jpeg)
+
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot.jpeg)
+
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%201.jpeg)
+
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%204.jpeg)
+
+
 ## TASK2
 # Write pugh chart for the 4 alternative designs shown in figure
 |Design objectives|Weights|Design1|Design2|Design3|Design4|
