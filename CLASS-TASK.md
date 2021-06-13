@@ -2,9 +2,9 @@
 # ASSIGN WEIGHTS TO OBJECTIVES
 |Objectives|Weights|
 |----------|-------|
-|safety|7|
-|Ease of use|8|
-|Portability|6|
+|Weight of the bot|7|
+|Ease of use|9|
+|Portability|7|
 |Use of standard parts|8|
 |Cost|5|
 
