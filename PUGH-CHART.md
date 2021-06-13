@@ -26,9 +26,9 @@
 |Portability|7|--|Datum|-|-|
 |Use of standard parts|8|+|Datum|+|-|
 |Cost|5|+|Datum|+|-|
-|score(+)||8||16|34|
-|Score(-)||-29||-24|-7|
-|Total||-31||-8|27|
+|score(+)||13||13|16|
+|Score(-)||-37||-23|-20|
+|Total||-24||-10|-4|
 
 ## TASK3
 # Justifications for the scores given
@@ -51,6 +51,6 @@
 ||Cost|5|Anti-frction bearings are expensive and use of lubricants also adds to the cost|
 |4|Weight of the bot|7|Body of bot is made of foam sheets and it consists of lightweight pulleys |
 ||Ease of use|9|The user has to unload the load manually|
-||Portability|-7|as it is made of foam sheets , it's delicate.|
+||Portability|-7|As it is made of foam sheets , it's delicate.|
 ||Use of standard parts|-8|The body of the bot can be made of a better material than foam sheets|
 ||Cost|-5|The material and components used in making this bot are not expensive |
