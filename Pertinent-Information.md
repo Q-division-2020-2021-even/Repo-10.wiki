@@ -14,7 +14,7 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/unnamed.png)
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/unnamed%20(1).png)
 
-#Jahnavi H(1724)
+# Jahnavi H(1724)
 | Sl.No | Link Address | Product Features | Mechanical Components | Electrical Components |
 |-------|--------------|------------------|-----------------------|-----------------------|
 |01|https://www.researchgate.net/publication/327781968_Design_and_fabrication_of_wheeled_pole_climbing_robot_with_high_payload_capacity|Designandfabrication of wheeled pole climbing robot with high payload capacity:consist of 3DCmotor is used as it has high torque and is easy to control, less rpm which is enough for gripping poles or pipes. the robot structure is made up of aluminium. pole climbing robot was specially designed to detect internal steel fractures with suspension bridges .the moving wheel of the cable climbing robot will be attached to surface of the cable by vacuum suction it consists of one driving trolley and two driventrolleys.|Aluminum|30 rpm DC motor ,servo motor, arduion uno.|
@@ -30,7 +30,7 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/pasted%20image%200%20(3).png)
 
 
-#Nikhil Kulkarni(1737)
+# Nikhil Kulkarni(1737)
 | sl.no | Link Address | Products Features | Mechanical Components | Electrical Components |
 |-------|--------------|-------------------|-----------------------|-----------------------|
 |01|https://www.reseacrhgate.net/publication/257725374_Piston_Mechanism_Based_Rope_Climbing_Robot| This  project introduces  a new  and effective approachforrope climbingrobot.Inthis robot, only  1 DC  motor and  2 servo motors are neededforthemajortask,whichis theclimbingoperation.Thissystem, in  general, is easy  to build and to control.  The system  had beenusedforarope climbing  competition  for robotic competition  and  the  result in  thecompetitionwasencouraging.Thispresented  robot  design  used  a total  of  20  seconds to accomplish  both  task  1 and task  2. In  thefuture,somestudiesonpossibleimprovementsuchasaddinginPIDcontroller to the control system, could be doneinorder to preservethe stabilityof  the robot mechanism  apart from increasing the linear  with  high  speed performance in  the rope climbing  operation  | rope, foam sheets, compartment, clampers, end bar, sliders, crank, connecting rods, screws, spanars, nuts and bolts, screw drivers, glue gun, soldring gun. | double shaft DC motors, Microcontroller PIC16F877A, Servo Motors (Metallic gears), Hand drill dc motors, LEDs, DC Supply 5V, DC Supply 12V|
