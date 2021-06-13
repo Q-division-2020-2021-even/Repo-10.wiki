@@ -21,11 +21,11 @@
 # Write pugh chart for the 4 alternative designs shown in figure
 |Design objectives|Weights|Design1|Design2|Design3|Design4|
 |-----------------|-------|-------|-------|-------|-------|
-|Weight of the bot|7|--|Datum|-|-|
-|Ease of use|9|-|Datum|-|++|
-|Portability|7|--|Datum|-|0|
-|Use of standard parts|8|+|Datum|+|+|
-|Cost|5|+|Datum|+|++|
+|Weight of the bot|7|--|Datum|-|+|
+|Ease of use|9|-|Datum|-|+|
+|Portability|7|--|Datum|-|-|
+|Use of standard parts|8|+|Datum|+|-|
+|Cost|5|+|Datum|+|-|
 |score(+)||8||16|34|
 |Score(-)||-29||-24|-7|
 |Total||-31||-8|27|
@@ -49,8 +49,8 @@
 ||Portability|-7|As the rope is held between the wheels it's difficult to detach it from the rope|
 ||Use of standard parts|8|As friction will be generated between the wheels and the rope , we will have to use anti-friction bearing and lubricants|
 ||Cost|5|Anti-frction bearings are expensive and use of lubricants also adds to the cost|
-|4|Weight of the bot|-7|The design is not much safe as powered arm may brake as more force is applied|
-||Ease of use|16|Its Automated|
-||Portability|0|It makes not much weight & can be easily portable|
-||Use of standard parts|8|The powered arm should resist high force & pressure|
-||Cost|10|The parts used in Powered arm are a bit costly|
+|4|Weight of the bot|7|Body of bot is made of foam sheets and it consists of lightweight pulleys |
+||Ease of use|9|The user has to unload the load manually|
+||Portability|-7|as it is made of foam sheets , it's delicate.|
+||Use of standard parts|-8|The body of the bot can be made of a better material than foam sheets|
+||Cost|-5|The material and components used in making this bot are not expensive |
