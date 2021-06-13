@@ -37,8 +37,8 @@ O6.|Low cost maintenance.|  |
 
 |Number|Constraints(Pick answers marked with C)|Guide review|
 |------|---------------------------------------|------------|
-B1.|The bot should be able to carry400-500gms of weight.|  |
-B2.|The speed of the bot should be-0 to 0.2m/s.|  |  
+B1.|The bot should be able to carry 400-500gms of weight.|  |
+B2.|The speed of the bot should be 0 to 0.2m/s.|  |  
 
 |Number|List the functions (Pick answers marked with F)|Guide review|
 |------|-----------------------------------------------|------------|
@@ -125,7 +125,7 @@ F5.|It should be a stable robot.|  |
 
 ## Design a system for a factory:
 ### Problem Definition 1.3:
-* The horizontally moving rope walking bot should be light, user-friendly, low-maintenance, and stable. It must be battery-operated and controlled remotely. It should be able to transport loads of 400-500 grams and travel at a speed of 0.2 meters per second. It can't be more than Rs 5000. The bot must maintain a tight grasp on the rope and transport the weight to its destination.
+* The horizontally moving rope walking bot should be light, user-friendly, low-maintenance, and stable. It must be battery-operated and controlled remotely. It should be able to transport loads of 400-500 grams and travel at a speed of 0.2 meters per second. It can't be more than Rs 5000. The bot must maintain a tight grasp on the rope and transport the load to its destination.
 
 
 
