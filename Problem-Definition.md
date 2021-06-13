@@ -24,8 +24,7 @@ Rope walking robot can be used for carrying and unloading objects at places with
 6.In which direction the robot has to move?|The bot should move in Horizontal direction.|C
 7.What are the other things you want in your robot?|It should intimate when overloaded.|F
 8.How should be the rope walking bot? |It should be lightweight,easy to use with low cost maintenance .|O
-9.What should be the size of machine??|Dimensions of the bot should be 25*25*25 cms.|C
-10.Do u have anything to add to the rope walking bot??|It mus alert the user after on reaching the destination , indicate the speed and detect the obstacles in its path|F
+9.Do u have anything to add to the rope walking bot??|It mus alert the user after on reaching the destination , indicate the speed and detect the obstacles in its path|F
 
 |Number|Objectives (Pick answers marked with O)|Guide review|
 |------|---------------------------------------|------------|
@@ -40,7 +39,6 @@ O6.|Low cost maintenance.|  |
 |------|---------------------------------------|------------|
 B1.|The bot should be able to carry400-500gms of weight.|  |
 B2.|The speed of the bot should be-0 to 0.2m/s.|  |  
-B3. |Dimensions of the bot should be 25*25*25 cms.| |
 
 |Number|List the functions (Pick answers marked with F)|Guide review|
 |------|-----------------------------------------------|------------|
@@ -112,7 +110,7 @@ F5.|It should be a stable robot.|  |
 
 
 ### Problem Definition 1.2:
-* The rope walking bot should be a lightweight ,user friendly , low maintenance and a stable bot that travels in horizontal direction . It must be  battery operated  and remote controlled. It should be able to carry load of around 500gms-1Kg and travel with an average speed of about 0.2 m/s. It's dimensions should be 25*25*25 Cm and must cost less that Rs 5000.
+* The rope walking bot should be a lightweight ,user friendly , low maintenance and a stable bot that travels in horizontal direction . It must be  battery operated  and remote controlled. It should be able to carry load of around 500gms-1Kg and travel with an average speed of about 0.2 m/s. It must cost less that Rs 5000.
 
 
 |Sl.No| Functions |User group |Write (Common, unique)|
@@ -128,7 +126,7 @@ F5.|It should be a stable robot.|  |
 
 ## Design a system for a factory:
 ### Problem Definition 1.3:
-* The rope walking bot should be a lightweight ,user friendly , low maintenance and a stable bot that travels in horizontal direction . It must be  battery operated  and remote controlled. It should be able to carry load of around 400-500gms and travel with an average speed of about 0.2 m/s. It's dimensions should be 25*25*25 cm and must cost less that Rs 5000. The bot must have a firm grip on the rope and has to carry the load to its destination. It is supposed to alert the user when overloaded and once it reaches the destination, where it has to unload by itself. In addition to this , it has to also indicate the speed at which it's travelling and should detect the obstacles in its path.
+* The rope walking bot should be a lightweight ,user friendly , low maintenance and a stable bot that travels in horizontal direction . It must be  battery operated  and remote controlled. It should be able to carry load of around 400-500gms and travel with an average speed of about 0.2 m/s. It must cost less that Rs 5000. The bot must have a firm grip on the rope and has to carry the load to its destination. It is supposed to alert the user when overloaded and once it reaches the destination, where it has to unload by itself. In addition to this , it has to also indicate the speed at which it's travelling and should detect the obstacles in its path.
 
 
 
