@@ -26,6 +26,7 @@
 |  |Alert after reaching the destintion| 
 
 # Activity-3
+## Morphological chart
 |Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |------------|-------|-------|-------|-------|
 Indicaticating|Laser|Buzzer|LED light|SMS by GSM 900A|
