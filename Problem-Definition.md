@@ -24,12 +24,12 @@ Rope walking robot can be used for carrying and unloading objects at places with
 6.In which direction the robot has to move?|The bot should move in Horizontal direction.|C
 7.What are the other things you want in your robot?|It should intimate when overloaded.|F
 8.How should the rope walking bot be? |It should be lightweight,easy to use with low cost maintenance .|O
-9.Do you have anything to add to the rope walking bot?|It must alert the user after on reaching the destination , indicate the speed and detect the obstacles in its path|F
+9.Do you have anything else to add?|It must alert the user after on reaching the destination , indicate the speed and detect the obstacles in its path|F
 
 |Number|Objectives (Pick answers marked with O)|Guide review|
 |------|---------------------------------------|------------|
 O1.|The bot should be stable.|  |
-O2.|It should be controlled through Remote(Controlling of the bot).|  |
+O2.|It should be controlled through Remote.|  |
 O3.|It should be lightweight.|  |
 O4.|The bot should move in Horizontal direction.|  |
 O5.|User friendly.|  |
