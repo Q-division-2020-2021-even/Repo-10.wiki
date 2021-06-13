@@ -98,7 +98,7 @@ F5.|It should be a stable robot.|  |
 |7|It should be remote controlled. | User 1 | Common |
 
 ### Problem definition 1.1:
-* The rope walking bot should be a lightweight ,user friendly , low maintenance ,and a stable bot that travels in horizontal direction . It must be battery operated and remote controlled .
+* The rope walking bot should be lightweight ,user friendly , low maintenance ,and a stable bot which travels in horizontal direction . It must be battery operated and controlled via remote .
 
 |Sl.No| Constraints |User group |Write (Common, unique/ Contradictory*)|
 |-----|-------------|-----------|--------------------------------------|
@@ -109,7 +109,7 @@ F5.|It should be a stable robot.|  |
 
 
 ### Problem Definition 1.2:
-* The rope walking bot should be a lightweight ,user friendly , low maintenance and a stable bot that travels in horizontal direction . It must be  battery operated  and remote controlled. It should be able to carry load of around 500gms-1Kg and travel with an average speed of about 0.2 m/s. It must cost less that Rs 5000.
+* The rope walking bot should be light, user-friendly, low-maintenance, and stable when moving in a horizontal manner. It must be battery-operated and controllable from a distance. It should be able to carry a load of 400-500 grams and travel at a speed of 0.2 meters per second. It can't be more than Rs 5000.
 
 
 |Sl.No| Functions |User group |Write (Common, unique)|
@@ -125,8 +125,7 @@ F5.|It should be a stable robot.|  |
 
 ## Design a system for a factory:
 ### Problem Definition 1.3:
-* The rope walking bot should be a lightweight, user-friendly, low maintenance, and stable bot that travels in the horizontal direction. It must be battery-operated and remote-controlled. It should be able to carry loads of around 400-500gms and travel with an average speed of about 0.2 m/s. It must cost less than Rs 5000. The bot must have a firm grip on the rope and has to carry the load to its destination and it's also expected to calculate the distance by itself. It is supposed to alert the user when overloaded and once it reaches the destination, where it has to unload by itself. In addition to this, it has to also indicate the speed at which it's traveling and should detect the obstacles in its path.
- 
+* The horizontally moving rope walking bot should be light, user-friendly, low-maintenance, and stable. It must be battery-operated and controlled remotely. It should be able to transport loads of 400-500 grams and travel at a speed of 0.2 meters per second. It can't be more than Rs 5000. The bot must maintain a tight grasp on the rope and transport the weight to its destination.
 
 
 
