@@ -104,8 +104,7 @@ F5.|It should be a stable robot.|  |
 |-----|-------------|-----------|--------------------------------------|
 |1|It should carry around 400-500gms load |User 2|Common|
 |2|It should cost less than 5000rs|User 2|Unique|
-|3|It should be of the dimensions : 25cms*25cms*25cms. |User 1|Common|
-|4|It should travel with a speed of about 0.2m/s.| User 1 | Common |
+|3|It should travel with a speed of about 0.2m/s.| User 1 | Common |
 
 
 
