@@ -16,15 +16,15 @@ Rope walking robot can be used for carrying and unloading objects at places with
 # Task B1
 |Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function?Write O/F/C|
 |---------------------------------------|------------|--------------------------------------------------------------|
-1.What amount of weight  rope walking bot should be able to carry?|The bot should be able to carry400-500gms of weight.|C
+1.What amount of weight  rope walking bot should be able to carry?|The bot should be able to carry 400-500gms of load.|C
 2.How should be the quality & strength level of the bot?|The bot should be stable.|O
-3.What should be the speed of the rope walking bot?|The speed of the bot should be-0 to 0.2m/s.|C
+3.What should be the speed of the rope walking bot?|The speed of the bot should be 0 to 0.2m/s.|C
 4.How do you want to control the rope walking bot? |It should be controlled through Remote .|O
-5.How do you expect the robot to be?|It should hold the rope firmly and move to the destination without any glitch.|F
+5.What other features would you desire in the robot?|It should hold the rope firmly and move to the destination without any glitch.|F
 6.In which direction the robot has to move?|The bot should move in Horizontal direction.|C
 7.What are the other things you want in your robot?|It should intimate when overloaded.|F
-8.How should be the rope walking bot? |It should be lightweight,easy to use with low cost maintenance .|O
-9.Do u have anything to add to the rope walking bot??|It mus alert the user after on reaching the destination , indicate the speed and detect the obstacles in its path|F
+8.How should the rope walking bot be? |It should be lightweight,easy to use with low cost maintenance .|O
+9.Do u have anything to add to the rope walking bot?|It must alert the user after on reaching the destination , indicate the speed and detect the obstacles in its path|F
 
 |Number|Objectives (Pick answers marked with O)|Guide review|
 |------|---------------------------------------|------------|
@@ -37,7 +37,7 @@ O6.|Low cost maintenance.|  |
 
 |Number|Constraints(Pick answers marked with C)|Guide review|
 |------|---------------------------------------|------------|
-B1.|The bot should be able to carry 400-500gms of weight.|  |
+B1.|The bot should be able to carry 400-500gms of load.|  |
 B2.|The speed of the bot should be 0 to 0.2m/s.|  |  
 
 |Number|List the functions (Pick answers marked with F)|Guide review|
@@ -52,7 +52,7 @@ F5.|It should detect the obstacles in its path.|  |
 |Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function?Write O/F/C|
 |---------------------------------------|------------|--------------------------------------------------------------|
 01.For what purpose will you be using the rope walking bot?|In the factory to carry goods.|F
-02.What amount of load are you expecting the robot to carry?|It should carry around 400-500gms|C
+02.What amount of load are you expecting the robot to carry?|It should carry around 400-500gms of load. |C
 03.What is the one main feature that you are expecting in the robot?|It should be lightweight.|O
 04.At what speed do you expect the robot to move?|The speed must be around 0 - 0.18  meters per second |C
 05.How much are you willing to pay for the robot?|Less than 5000 Rs|C
@@ -71,9 +71,9 @@ O4.|It is battery operated.|  |
 
 |Number|Constraints(Pick answers marked with C)|Guide review|
 |------|---------------------------------------|------------|
-B1.|It should carry around 400-500gms.|  |
-B2.|The speed must be around 0-0.18m/s|  |
-B3. |Less than 5000 Rs| |
+B1.|It should carry around 400-500gms of load .|  |
+B2.|The speed must be around 0-0.18m/s.|  |
+B3. |Less than 5000 Rs.| |
 
 |Number|List the functions (Pick answers marked with F)|Guide review|
 |------|-----------------------------------------------|------------|
