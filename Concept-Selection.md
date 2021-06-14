@@ -12,7 +12,7 @@
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot.jpeg)
 
-blob:https://web.whatsapp.com/bf1f8107-6e96-49d0-b1e9-3b6f35f0f3f1
+
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%204.jpeg)
 
