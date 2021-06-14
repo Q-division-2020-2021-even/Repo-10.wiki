@@ -23,7 +23,7 @@
 |-----------------|-------|-------|-------|-------|-------|
 |Weight of the bot|7|--|Datum|-|+|
 |Ease of use|9|-|Datum|-|+|
-|Portability|7|--|Datum|-|-|
+|Portability|7|--|Datum|0|-|
 |Use of standard parts|8|+|Datum|+|-|
 |Cost|5|+|Datum|+|-|
 |score(+)||13||13|16|
@@ -44,11 +44,11 @@
 ||Portability|0|
 ||Use of standard parts|0|
 ||Cost|0|
-|3|Weight of the bot|-7|As it contains 4 wheels it's heavy.|
-||Ease of use|-9|There is no designated place to store the load|
-||Portability|-7|As the rope is held between the wheels it's difficult to detach it from the rope|
-||Use of standard parts|8|As friction will be generated between the wheels and the rope , we will have to use anti-friction bearing and lubricants|
-||Cost|5|Anti-frction bearings are expensive and use of lubricants also adds to the cost|
+|3|Weight of the bot|-7|Its made up of glass,so it will be heavy.|
+||Ease of use|-9|There is less space to place the load.|
+||Portability|0|Its small in sizes so it will be easy to carry.|
+||Use of standard parts|8|Its made up of good quality materials,it will have good strength. |
+||Cost|5|As its made up of good quality products it will be very costly.|
 |4|Weight of the bot|7|Body of bot is made of foam sheets and it consists of lightweight pulleys |
 ||Ease of use|9|The user has to unload the load manually|
 ||Portability|-7|As it is made of foam sheets , it's delicate.|
