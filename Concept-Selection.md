@@ -12,7 +12,7 @@
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot.jpeg)
 
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%201.jpeg)
+https://drive.google.com/file/d/1twNk9e5ttIruYYWkZobMLEERyWhnL-41/view?usp=drivesdk.jpeg
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%204.jpeg)
 
