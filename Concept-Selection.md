@@ -27,8 +27,8 @@
 |Use of standard parts|8|+|Datum|+|-|
 |Cost|5|+|Datum|+|-|
 |score(+)||13||13|16|
-|Score(-)||-37||-23|-20|
-|Total||-24||-10|-4|
+|Score(-)||-37||-16|-20|
+|Total||-24||-3|-4|
 
 ## TASK3
 # Justifications for the scores given
