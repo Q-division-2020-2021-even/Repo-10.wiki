@@ -44,9 +44,8 @@ B2.|The speed of the bot should be 0 to 0.2m/s.|  |
 |------|-----------------------------------------------|------------|
 F1.|It should hold the rope firmly. |  |
 F2.|It should alert the user on reaching the destination|  |
-F3.|It should alert when overloaded.|  |
 F4.|It should indicate the speed at which it's  travelling.|  |
-F5.|It should detect the obstacles in its path.|  |
+F5.|It should detect the destination.|  |
 
 # Task B2
 |Frame the question and ask your partner|Write Answer|Is the answer an objective, constraint of function?Write O/F/C|
