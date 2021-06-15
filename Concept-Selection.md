@@ -50,7 +50,7 @@
 ||Use of standard parts|8|Its made up of good quality materials,it will have good strength. |
 ||Cost|5|As its made up of good quality products it will be very costly.|
 |4|Weight of the bot|7|Body of bot is made of foam sheets and it consists of lightweight pulleys |
-||Ease of use|9|The user sometimes may not get the message after the bot reaches the destination from GSM module due to signal issues|
+||Ease of use|9|The user will be alerted with a LED light and a SMS on the provided contact number once the bot reaches the destination.|
 ||Portability|-7|As it is made of foam sheets , it's delicate.|
 ||Use of standard parts|-8|The body of the bot can be made of a better material than foam sheets|
 ||Cost|-5|The material and components used in making this bot are not expensive |
