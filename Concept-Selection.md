@@ -45,7 +45,7 @@
 ||Use of standard parts|0|
 ||Cost|0|
 |3|Weight of the bot|-7|Its made up of glass,so it will be heavy.|
-||Ease of use|-9|There is less space to place the load.|
+||Ease of use|-9|The user cannot use this bot on thin ropes.|
 ||Portability|0|Its small in sizes so it will be easy to carry.|
 ||Use of standard parts|8|Its made up of good quality materials,it will have good strength. |
 ||Cost|5|As its made up of good quality products it will be very costly.|
