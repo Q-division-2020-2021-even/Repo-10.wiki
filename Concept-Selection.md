@@ -21,14 +21,14 @@
 # Write pugh chart for the 4 alternative designs shown in figure
 |Design objectives|Weights|Design1|Design2|Design3|Design4|
 |-----------------|-------|-------|-------|-------|-------|
-|Weight of the bot|7|--|Datum|-|+|
+|Weight of the bot|7|--|Datum|+|+|
 |Ease of use|9|-|Datum|-|+|
-|Portability|7|--|Datum|0|-|
+|Portability|7|--|Datum|+|-|
 |Use of standard parts|8|+|Datum|+|-|
 |Cost|5|+|Datum|+|-|
-|score(+)||13||13|16|
-|Score(-)||-37||-16|-20|
-|Total||-24||-3|-4|
+|score(+)||13||27|16|
+|Score(-)||-37||-9|-20|
+|Total||-24||18|-4|
 
 ## TASK3
 # Justifications for the scores given
@@ -44,11 +44,11 @@
 ||Portability|0|
 ||Use of standard parts|0|
 ||Cost|0|
-|3|Weight of the bot|-7|Its made up of glass,so it will be heavy.|
+|3|Weight of the bot|7|The body of the bot is made of light weight material.|
 ||Ease of use|-9|The user cannot use this bot on thin ropes.|
-||Portability|0|Its small in sizes so it will be easy to carry.|
+||Portability|+7|As the bot is sturdy and wheels make it easy to carry around.|
 ||Use of standard parts|8|Its made up of good quality materials,it will have good strength. |
-||Cost|5|As its made up of good quality products it will be very costly.|
+||Cost|5|Tough its made up of good quality products it would hardly affect the cost.|
 |4|Weight of the bot|7|Body of bot is made of foam sheets and it consists of lightweight pulleys |
 ||Ease of use|9|The user will be alerted with a LED light and a SMS on the provided contact number once the bot reaches the destination.|
 ||Portability|-7|As it is made of foam sheets , it's delicate.|
