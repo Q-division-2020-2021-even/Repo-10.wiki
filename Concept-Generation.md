@@ -39,9 +39,9 @@ Speed detection|Photoelectric speed sensor|Speed IR Sensors|Arduino|SNG-QPLA-000
 
 |Subfunctions| Concept 1 | Concept 2 | Concept 3 | Concept 4 | Is unique? |
 |------------|-----------|-----------|-----------|-----------|------------|
-|Indicating| LED Light | Buzzer | LED light | GSM 900 A|
-|Gripping the rope | Four-bar mechanism | Wheels | Self locking grippers | Pulleys |
-|Unloading| Robotic Arm | Rack and Pinion | Slider-crank mechanism | Rack and Pinion |
+|Indicating| LED Light | LED light  |Buzzer | GSM 900 A|
+|Gripping the rope | Four-bar mechanism |Self locking grippers  | Wheels | Pulleys |
+|Unloading| Robotic Arm | Slider-crank mechanism | Rack and Pinion | Rack and Pinion |
 |Carrying the  load | Robotic Arm| Container | Container | Container |
-|Destination Detection | IR Proximity sensor | SONAR Sensors | IR Obstacle senor | Ultrasonic Sensors |
-|Speed Detection | Speed IR Sensor | Photoelectric speed sensor | IR Speed Sensor | SNG-QPLA-000 |			
+|Destination Detection | IR Proximity sensor | IR Obstacle senor | SONAR Sensors | Ultrasonic Sensors |
+|Speed Detection | Speed IR Sensor |  IR Speed sensors|Photoelectric speed sensor | SNG-QPLA-000 |			
