@@ -77,7 +77,7 @@ B3. |Less than 5000 Rs.| |
 |Number|List the functions (Pick answers marked with F)|Guide review|
 |------|-----------------------------------------------|------------|
 F1.|In the factory to carry goods.|  |
-F2.|It should unload automatically and must alert us when it is overloaded.|  |
+F2.|It should unload automatically and must alert us when it reaches the destination.|  |
 F3.|It should hold the rope firmly.|  |
 F4.|It must reach the destination without any glitch.|  |
 F5.|It should be a stable robot.|  |
