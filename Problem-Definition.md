@@ -32,7 +32,7 @@ O1.|The bot should be stable.|  |
 O2.|It should be controlled through Remote.|  |
 O3.|It should be lightweight.|  |
 O4.|The bot should move in Horizontal direction.|  |
-O5.|User friendly.|  |
+O5.|It should be User friendly.|  |
 O6.|Low cost maintenance.|  |
 07.|It should travel at a moderate speed.|
 
@@ -73,7 +73,7 @@ O4.|It is battery operated.|  |
 |Number|Constraints(Pick answers marked with C)|Guide review|
 |------|---------------------------------------|------------|
 B1.|It should carry around 400-500gms of load .|  |
-B3. |Less than 5000 Rs.| |
+B3.|It must cost less than 5000 Rs.| |
 
 |Number|List the functions (Pick answers marked with F)|Guide review|
 |------|-----------------------------------------------|------------|
@@ -97,6 +97,7 @@ F6.|It should alert us when it reaches the destination.| |
 |5|It should be battery operated| User 1|Unique|
 |6|It should move in horizontal direction.|user1|common|
 |7|It should be remote controlled. | User 1 | Common |
+|8|It should travel with a moderate speed.| User 2 | Common |
 
 ### Problem definition 1.1:
 * The rope walking bot should be lightweight ,user friendly , low maintenance ,and a stable bot which travels in horizontal direction with a moderate speed. It must be battery operated and controlled via remote .
@@ -105,7 +106,6 @@ F6.|It should alert us when it reaches the destination.| |
 |-----|-------------|-----------|--------------------------------------|
 |1|It should carry around 400-500gms load |User 2|Common|
 |2|It should cost less than 5000rs|User 2|Unique|
-|3|It should travel with a speed of about 0.2m/s.| User 1 | Common |
 
 
 
