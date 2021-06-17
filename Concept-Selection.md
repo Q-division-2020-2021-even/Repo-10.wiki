@@ -9,7 +9,8 @@
 |Cost|5|
 
 # Design 1
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%201.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%203.1.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20op.jpeg)
 
 
 # Design 2 (Datum)
@@ -17,8 +18,7 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20op1.jpeg)
 
 # Design 3
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%203.1.jpeg)
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20op.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%201.jpeg)
 
 
 # Design 4
@@ -29,14 +29,14 @@
 # Write pugh chart for the 4 alternative designs shown in figure
 |Design objectives|Weights|Design1|Design2|Design3|Design4|
 |-----------------|-------|-------|-------|-------|-------|
-|Weight of the bot|7|--|Datum|+|+|
+|Weight of the bot|7|+|Datum|--|+|
 |Ease of use|9|-|Datum|-|+|
-|Portability|7|--|Datum|+|-|
+|Portability|7|+|Datum|--|-|
 |Use of standard parts|8|+|Datum|+|-|
 |Cost|5|+|Datum|+|-|
-|score(+)||13||27|16|
-|Score(-)||-37||-9|-20|
-|Total||-24||18|-4|
+|score(+)||27||13|16|
+|Score(-)||-9||-37|-20|
+|Total||18||-24|-4|
 
 ## TASK3
 # Justifications for the scores given
