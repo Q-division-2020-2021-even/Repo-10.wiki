@@ -7,14 +7,13 @@
 |Portability|7|
 |Use of standard parts|8|
 |Cost|5|
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%201.jpeg)
 
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%202.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%202.jpeg)
 
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%203.1.jpeg)
 
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/WhatsApp%20Image%202021-06-13%20at%2019.29.15.jpeg)
-
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%204.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%204.jpeg)
 
 
 ## TASK2
