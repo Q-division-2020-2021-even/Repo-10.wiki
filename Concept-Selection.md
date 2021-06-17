@@ -8,14 +8,22 @@
 |Use of standard parts|8|
 |Cost|5|
 
+# Design 1
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%201.jpeg)
 
+
+# Design 2 (Datum)
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%202.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20op1.jpeg)
 
+# Design 3
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%203.1.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20op.jpeg)
 
+
+# Design 4
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%204.jpeg)
-
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20op2.jpeg)
 
 ## TASK2
 # Write pugh chart for the 4 alternative designs shown in figure
