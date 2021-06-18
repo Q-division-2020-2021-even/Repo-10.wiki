@@ -18,6 +18,7 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20op1.jpeg)
 
 # Design 3
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%203%20op.jpeg)
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20op3.jpeg)
 
 # Design 4
