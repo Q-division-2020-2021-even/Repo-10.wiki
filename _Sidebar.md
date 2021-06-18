@@ -23,3 +23,6 @@
 * [Function Tree](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Function-Tree)
 * [Morphological Chart](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Morphological-Chart)
 * [Concept Design](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Concept-Designs)
+
+***Concept Selection***
+* [Assign Weights To The Objectives](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Assign-Weights-To-The-Objectives)
