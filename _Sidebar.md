@@ -26,3 +26,4 @@
 
 ***Concept Selection***
 * [Assign Weights To The Objectives](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Assign-Weights-To-The-Objectives)
+* [Pugh Chart](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Pugh-Chart)
