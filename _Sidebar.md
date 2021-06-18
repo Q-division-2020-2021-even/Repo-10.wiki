@@ -17,4 +17,7 @@
 * [Task D](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-D)
 * [Task E](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-E)
 * [Task F](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-F)
+
+***Concept Generation***
 * [Identify Functions](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Identify-Functions)
+* [Function Tree](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Function-Tree)
