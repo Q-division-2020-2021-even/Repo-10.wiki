@@ -16,3 +16,4 @@
 * [Task C](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-C)
 * [Task D](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-D)
 * [Task E](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-E)
+* [Task F](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-F)
