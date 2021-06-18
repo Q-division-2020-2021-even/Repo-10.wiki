@@ -29,3 +29,6 @@
 * [Pugh Chart](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Pugh-Chart)
 * [Justification for the scores given](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Justification-for-the-scores-given)
 * [Selected Design](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Selected-Design)
+
+***Product Architecture***
+* [Functional Clustering and Subsystem Identification](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/5.Product-Architecture)
