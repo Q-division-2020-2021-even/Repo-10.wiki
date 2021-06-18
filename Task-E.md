@@ -1,3 +1,4 @@
+## Functions
 |Sl.No| Functions |User group |Write (Common, unique)|
 |-----|-----------|-----------|----------------------|
 |1|In the factory to carry goods. |User 2|Common|
