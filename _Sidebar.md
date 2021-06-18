@@ -8,3 +8,8 @@
 * [Jahnavi H](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Jahnavi-H)
 * [Vaishnavi P](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Vaishnavi-P)
 * [Nikhil Kulkarni](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Nikhil-Kulkarni)
+
+***Problem Definition***
+* [Task A](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-A)
+* [Task B1](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-B1)
+* [Task B2](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-B2)
