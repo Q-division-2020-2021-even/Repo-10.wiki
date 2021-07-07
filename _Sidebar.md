@@ -32,3 +32,8 @@
 
 ***Product Architecture***
 * [Functional Clustering and Subsystem Identification](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/5.Product-Architecture)
+
+***Modeling***
+* [Modeling - Subsystem Deliverables](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Modeling---Sub-systems-deliverables)
+* [Modeling - System Integration](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Modeling---System-Integration)
+* [Motor sizing and battery sizing](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Motor-sizing-and-battery-sizing)
