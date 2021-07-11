@@ -8,7 +8,7 @@
 6.In which direction the robot has to move?|The bot should move in Horizontal direction. |C
 7.What are the other things you want in your robot?|It must alert the user on reaching the destination |F
 8.How should the rope walking bot be? |It should be lightweight, easy to use with low cost maintenance .|O
-9.Do you have anything else to add?|It should indicate the speed |F
+9.Do you have anything else to add?|It should indicate if it senses an obstacle |F
 
 |Number| Objectives (Pick answers marked with O)|Guide review|
 |------|---------------------------------------|------------|
