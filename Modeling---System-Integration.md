@@ -4,7 +4,7 @@
 
 # Flowchart
 
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Flowchart%20team%2010.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/WhatsApp%20Image%202021-07-12%20at%2012.46.16%20AM.jpeg)
 
 # Circuit Diagram 
 
