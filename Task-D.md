@@ -7,4 +7,4 @@
 
 
 ### Problem Definition 1.2:
-* The rope walking bot should be light, user-friendly, low-maintenance, and stable when moving in a horizontal manner. It must be battery-operated and controllable from a distance. It should be able to carry a load of 400-500 grams . It can't be more than Rs 5000.
+* The rope walking bot should be light, user-friendly, low-maintenance, and stable when moving in a horizontal manner. It must be battery-operated and controllable from a distance. It should be able to carry a load of 400-500 grams . It can't cost more than Rs 5000.
