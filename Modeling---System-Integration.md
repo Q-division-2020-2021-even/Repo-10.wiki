@@ -8,8 +8,7 @@
 
 # Circuit Diagram 
 
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Circuit%20Diagram%20Team%2010.png)
-
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Team%2010%20Circuit%20OP.png)
 # Bill of Materials 
 
 |Sl.No|Part Name|Material with which the part is made up of|Description of the part|Quantity required|Cost|
