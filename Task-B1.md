@@ -29,5 +29,5 @@ B1.|The bot should be able to carry 400-500gms of load.|  |
 |------|-----------------------------------------------|------------|
 F1.|It should hold the rope firmly. |  |
 F2.|It should alert the user on reaching the destination|  |
-F3.|It should indicate the speed at which it's  travelling.|  |
+F3.|It should indicate when an obstacle is detected.|  |
 F4.|It should detect the destination.|  |
