@@ -1,2 +1,1 @@
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20Design%20op.jpeg)
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%20op1.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/WhatsApp%20Image%202021-07-11%20at%201.50.06%20PM.jpeg)
