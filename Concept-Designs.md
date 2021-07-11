@@ -5,7 +5,7 @@
 |Indicating| LED Light | LED light and Buzzer |Buzzer | GSM 900 A|
 |Gripping the rope | Four-bar mechanism |Rollers| Wheels | Pulleys |
 |Unloading| Robotic Arm | Slider-crank mechanism | Rack and Pinion | Rack and Pinion |
-|Carrying the  load | Robotic Arm| Tray | Tray | Tray |
+|Carrying the  load | Robotic Arm| Tray | Container | Container |
 |Destination Detection | IR Proximity sensor | IR Obstacle senor | SONAR Sensors | Ultrasonic Sensors |
 |Speed Detection | Speed IR Sensor | Speedometer|Photoelectric speed sensor | SNG-QPLA-000 |
 
