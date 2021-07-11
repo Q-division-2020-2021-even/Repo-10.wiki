@@ -1,20 +1,26 @@
 # 3D Model Subsystems
 
+## Motion
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Subsystem(Motion).png)
 
+## Unloading
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Subsystem(Unloading).png)
 
 # Flowchart Subsystems
 
+## Motion
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Subsystem(Motion)%20Flowchart.jpeg)
 
+## Unloading
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Subsystem(Unloading)%20Flowchart.jpeg)
 
 # Circuit Diagram Subsystems
 
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Subsystem(Motion)%20Circuit%20Diagram.png)
+## Unloading
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Subsystem(Unloading)%20OP.png)
 
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Subsysyem(Unloading)%20Circuit%20Diagram.png)
+## Motion
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Subsystem(Motion)%20OP.png)
 
 # Bill of Material Subsystems
 
