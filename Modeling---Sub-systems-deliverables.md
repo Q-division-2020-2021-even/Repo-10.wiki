@@ -6,6 +6,17 @@
 ## Unloading
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Subsystem(Unloading).png)
 
+## Motion DC Motor Casing
+
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/photo_2021-07-12_11-42-15.jpg)
+
+ ## Bot Casing           
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/photo_2021-07-12_11-42-17.jpg)
+
+## Unloading DC Motor Casing
+                            
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/photo_2021-07-12_11-42-19.jpg)
+
 # Flowchart Subsystems
 
 ## Motion
