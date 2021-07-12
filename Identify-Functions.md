@@ -10,5 +10,5 @@
 |08| | Move in the horizontal direction|
 |09| | Indicate when it is about to move|
 |10| | Balancing on the rope while carrying the load|
-|11| | Speed Detection|
+|11| | Obstacle Detection|
 |12| | Destination detection|
