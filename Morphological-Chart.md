@@ -6,4 +6,4 @@ Gripping the rope|Self -locking grippers|wheels| Pulleys| Rollers|
 unloading|Robotic Arm|Rack and pinion mechanism|Slider-crank mechanism| |
 Carrying the load|Container|Robotic Arm| Tray | |	
 Destination detection|SONAR Sensors|IR Obstacle sensors|Ultrasonic sensors|IR Proximity Sensors|
-Speed detection|Photoelectric speed sensor|Speed IR Sensors|Arduino|SNG-QPLA-000|
+Obstacle detection|IR proximity sensors|IR obstacle Sensors|Ultrasonic distance sensors|Ularsonic obstacle sensors|
