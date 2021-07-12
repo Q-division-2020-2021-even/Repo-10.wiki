@@ -7,7 +7,7 @@
 |Unloading| Robotic Arm | Slider-crank mechanism | Rack and Pinion | Rack and Pinion |
 |Carrying the  load | Robotic Arm| Tray | Container | Container |
 |Destination Detection | IR Proximity sensor | IR Obstacle senor | SONAR Sensors | Ultrasonic Sensors |
-|Speed Detection | Speed IR Sensor | Speedometer|Photoelectric speed sensor | SNG-QPLA-000 |
+|Obstacle Detection |  IR obstacle Sensor |  Ultrasonic distance sensor | IR Proximity sensor|SONAR Sensors|
 
 # Design 1
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Bot%20design%203.1.jpeg)
