@@ -1,4 +1,4 @@
-**Team 10**
+*Team 10*
 
 * [Team Info](https://github.com/Q-division-2020-2021-even/Repo-10/wiki)
 
