@@ -1,5 +1,5 @@
-# Course Project: Rope walking bot 
-## Team 10
+## Course Project: Rope walking bot 
+### Team 10
 |Roll No.|Student Name|
 |--------|------------|
 |1722|Sudeep Padaki|
