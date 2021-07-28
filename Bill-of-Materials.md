@@ -29,17 +29,7 @@
 |11.|52mm bolt|Steel|It joins the slider crank base and the DC motor box.|1|Rs 80|
 |12.|37mm bolt|Steel|It joins the pivots with the slider crank.|2|Rs 100| 
 
-
-
-
-
-
-
-
-
-
-
-# Integrated Bill of Materials 
+# Bill of Materials Of The Entire System 
 
 |Sl.No|Part Name|Material with which the part is made up of|Description of the part|Quantity required|Cost|
 |-----|---------|------------------------------------------|-----------------------|-----------------|----|
