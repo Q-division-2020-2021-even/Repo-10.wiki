@@ -33,7 +33,7 @@
 * [Selected Design](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Selected-Design)
 
 
-***Modeling***
+***Virtual Implementation***
 * [ Image of 3D modeling of each subsystem and assembly of the entire system.](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Modeling---Sub-systems-deliverables)
 * [Circuit diagram of each subsystem and entire system.](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Modeling---System-Integration)
 * [Flowchart of each subsystem and  entire system](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Flowchart)
