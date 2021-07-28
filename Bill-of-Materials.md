@@ -1,4 +1,4 @@
-# Bill of Material Subsystems
+# Bill of Material of Subsystems
 
 ## Motion
 
