@@ -36,4 +36,5 @@
 ***Modeling***
 * [Modeling - Subsystem Deliverables](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Modeling---Sub-systems-deliverables)
 * [Modeling - System Integration](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Modeling---System-Integration)
+* [Bill of Materials](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Bill-of-Materials)
 * [Motor sizing and battery sizing](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Motor-sizing-and-battery-sizing)
