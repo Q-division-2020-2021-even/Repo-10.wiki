@@ -39,4 +39,4 @@
 * [Flowchart of each subsystem and  entire system](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Flowchart)
 * [BOM(Bill of material) of each subsystem and  entire system. ](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Bill-of-Materials)
 * [Motor sizing and Battery sizing of the system.](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Motor-sizing-and-battery-sizing)
-* [3D MOdeling Files](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/3D-Model-Files)
+* [3D Modeling Files](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/3D-Model-Files)
