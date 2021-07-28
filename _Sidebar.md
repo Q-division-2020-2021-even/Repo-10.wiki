@@ -18,11 +18,13 @@
 * [Task E](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-E)
 * [Task F](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Task-F)
 
-***Concept Generation***
+***Concept Generation and Product Architecture***
 * [Identify Functions](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Identify-Functions)
 * [Function Tree](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Function-Tree)
 * [Morphological Chart](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Morphological-Chart)
 * [Concept Design](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Concept-Designs)
+* [Functional Clustering and Subsystem Identification](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/5.Product-Architecture)
+
 
 ***Concept Selection***
 * [Assign Weights To The Objectives](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Assign-Weights-To-The-Objectives)
@@ -30,8 +32,6 @@
 * [Justification for the scores given](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Justification-for-the-scores-given)
 * [Selected Design](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Selected-Design)
 
-***Product Architecture***
-* [Functional Clustering and Subsystem Identification](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/5.Product-Architecture)
 
 ***Modeling***
 * [Modeling - Subsystem Deliverables](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Modeling---Sub-systems-deliverables)
