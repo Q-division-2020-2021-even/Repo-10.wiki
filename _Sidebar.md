@@ -34,7 +34,7 @@
 
 
 ***Modeling***
-* [3D Model] Deliverables](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Modeling---Sub-systems-deliverables)
+* [3D Model](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Modeling---Sub-systems-deliverables)
 * [Circuit](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Modeling---System-Integration)
 * [Flowchart](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Flowchart)
 * [Bill of Materials](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Bill-of-Materials)
