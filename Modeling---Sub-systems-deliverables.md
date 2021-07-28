@@ -19,11 +19,3 @@
 ## Unloading DC Motor Casing
                             
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/photo_2021-07-12_11-42-19.jpg)
-
-# Flowchart Subsystems
-
-## Motion
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Flowchart%201.jpeg)
-
-## Unloading
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Flowchart%202.jpeg)
