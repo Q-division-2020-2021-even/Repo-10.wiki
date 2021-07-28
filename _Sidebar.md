@@ -35,7 +35,7 @@
 
 # ***Virtual Implementation***
 * [ Image of 3D modeling of each subsystem and assembly of the entire system.](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Modeling---Sub-systems-deliverables)
-* [Circuit diagram of each subsystem and entire system.](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Circuit-Diagram)
+* [Circuit Diagram of Each Subsystem and Entire System](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Circuit-Diagram)
 * [Flowchart of each subsystem and  entire system](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Flowchart)
 * [BOM(Bill of material) of each subsystem and  entire system. ](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Bill-of-Materials)
 * [Motor sizing and Battery sizing of the system.](https://github.com/Q-division-2020-2021-even/Repo-10/wiki/Motor-sizing-and-battery-sizing)
