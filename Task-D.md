@@ -1,7 +1,7 @@
 ## Constraints 
 |Sl.No| Constraints |User group |Write (Common, unique/ Contradictory*)|
 |-----|-------------|-----------|--------------------------------------|
-|1|It should carry around 400-500gms load |User 2|Common|
+|1|It should carry around 400-500gms load |User 1|Common|
 |2|It should cost less than 5000rs|User 2|Unique|
 
 
