@@ -19,3 +19,6 @@
 
 # Integrated 3D Model
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Q_Div_Team_10.png)
+
+# 3D Model Simulation
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Tweek%201%20op.gif)
