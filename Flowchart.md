@@ -1,7 +1,7 @@
 # Flowchart Subsystems
 
 ## Motion
-![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Flowchart%201.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/download%20(1).png)
 
 ## Unloading
 ![](https://github.com/Q-division-2020-2021-even/Repo-10/blob/main/Flowchart%202.jpeg)
